@@ -1,5 +1,3 @@
-# Admin Area
-
 ## Face Recog.
 
 _Under construction..._
